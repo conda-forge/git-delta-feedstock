@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.26.0"
+  version: "0.26.2"
 
 package:
   name: git-delta
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/dandavison/delta/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 041d2abef9c2f568401c10b67f6d2e53d05f03ecc2236ee7b321c8079d30c971
+  sha256: 4829d8371355dd4c6e85823b5de7fd303dec024295164881157c1d557d32eaf6
   patches:
     - 0001-fallback-to-temporary-cache-directory.patch
 
